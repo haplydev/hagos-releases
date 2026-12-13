@@ -25,7 +25,8 @@ Or from the tarball on [Releases](https://github.com/haplydev/hagos-releases/rel
 shasum -a 256 hagos_<version>_darwin_<arch>.tar.gz   # must match its line in checksums.txt
 mkdir hagos && tar xzf hagos_<version>_darwin_<arch>.tar.gz -C hagos
 xattr -dr com.apple.quarantine hagos   # only if a browser downloaded it
-cp hagos/hagos* ~/.local/bin/          # or another folder on your PATH
+mkdir -p ~/.local/bin                  # or another folder on your PATH
+cp hagos/hagos* ~/.local/bin/          # ~/.local/bin must be on your PATH
 hagos setup && hagos watch --install && hagos doctor
 ```
 
@@ -36,7 +37,7 @@ brew upgrade --cask hagos
 hagos setup
 ```
 
-From the tarball: copy the new `hagos*` binaries over the old ones, then run `hagos setup`.
+From the tarball: delete the old `hagos*` binaries, then copy in the new ones and run `hagos setup`. Do not `cp` over the old files: macOS can then kill the new binary when it starts.
 
 Run `hagos setup` after each upgrade. It puts the new skill, scripts and mods in place and restarts Hagos' services.
 
