@@ -1,6 +1,6 @@
 # Hagos releases
 
-Release builds of [Hagos](https://hagos.dev). Hagos starts coding agents in [Herdr](https://herdr.dev), one git worktree per task.
+Release builds of [Hagos](https://hagos.dev).
 
 This repo holds only the builds. See [Releases](https://github.com/haplydev/hagos-releases/releases).
 
