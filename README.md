@@ -17,7 +17,7 @@ hagos doctor            # checks the rest
 
 Needs macOS, git, [Herdr](https://herdr.dev) and an agent CLI (Claude Code by default).
 
-Or download `hagos_<version>_darwin_<arch>.tar.gz` from [Releases](https://github.com/haplydev/hagos-releases/releases) (`arm64` for Apple silicon, `amd64` for Intel). Check it against `checksums.txt`, unpack it, put the `hagos*` binaries on your `PATH` and run the same commands as above. If you downloaded it with a browser, remove the quarantine flag first: `xattr -dr com.apple.quarantine <folder>`.
+Or download `hagos_<version>_darwin_<arch>.tar.gz` from [Releases](https://github.com/haplydev/hagos-releases/releases) (`arm64` for Apple silicon, `amd64` for Intel). Check it against `checksums.txt`, unpack it, put the `hagos*` binaries on your `PATH`, then run `hagos setup`, `hagos watch --install` and `hagos doctor`. If you downloaded it with a browser, remove the quarantine flag first: `xattr -dr com.apple.quarantine <folder>`.
 
 ## Upgrade
 
