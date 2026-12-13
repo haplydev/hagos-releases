@@ -23,7 +23,7 @@ Or from the tarball on [Releases](https://github.com/haplydev/hagos-releases/rel
 
 ```sh
 shasum -a 256 hagos_<version>_darwin_<arch>.tar.gz   # must match its line in checksums.txt
-mkdir hagos && tar xzf hagos_<version>_darwin_<arch>.tar.gz -C hagos
+mkdir -p hagos && tar xzf hagos_<version>_darwin_<arch>.tar.gz -C hagos
 xattr -dr com.apple.quarantine hagos   # only if a browser downloaded it
 mkdir -p ~/.local/bin                  # or another folder on your PATH
 cp hagos/hagos* ~/.local/bin/          # ~/.local/bin must be on your PATH
